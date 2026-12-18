@@ -1,6 +1,6 @@
 # Luciano Iván Alvarez
 
-**Desarrollador full stack · IA aplicada a operaciones industriales**
+**Desarrollador full stack · IA aplicada a operaciones industriales**  
 Neuquén, Argentina · 10 años en Oil & Gas
 
 Estoy terminando la Licenciatura en Inteligencia Artificial y Robótica (Universidad Siglo 21, tesis entregada). Vengo del mantenimiento y la planificación en Oil & Gas (SLB, Cameron, Moto Mecánica Argentina) y hoy construyo software que resuelve problemas de esas operaciones. Desarrollo orquestando agentes de IA (Claude Code, Cursor): defino el problema, dirijo la implementación y verifico el resultado.
@@ -14,7 +14,7 @@ Estoy terminando la Licenciatura en Inteligencia Artificial y Robótica (Univers
 
 ## Stack
 
-Python · TypeScript · C#/.NET · FastAPI · Angular · React · PostgreSQL · Docker · Git · Linux
+Python · TypeScript · C#/.NET · FastAPI · Angular · React · PostgreSQL · Docker · Git · Linux  
 Dominio: mantenimiento y confiabilidad, ISO 14224, API 6A/6D, SAP
 
 ## Contacto
