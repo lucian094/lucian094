@@ -10,7 +10,7 @@ Estoy terminando la Licenciatura en Inteligencia Artificial y Robótica (Univers
 - **[MAPAIA](https://github.com/lucian094/MAPAIA)**: metodología abierta para adoptar agentes de IA en el desarrollo de software, con recorridos según el perfil (inicial, con experiencia, nativo) y temas prácticos como prompts, archivos de contexto, MCP y skills. [Sitio interactivo](https://lucian094.github.io/MAPAIA/)
 - **LIA PTMS** (tesis, en desarrollo): sistema de gestión de mantenimiento con modelo de datos basado en ISO 14224, clasificación de notas de técnicos hacia modos de falla y KPIs de confiabilidad (MTBF, MTTR). FastAPI · React · Python.
 - **FaultTalk** (demo): agente de voz para que un técnico reporte una falla de bomba hablando. ElevenLabs · Vercel. [Probar la demo](https://faulttalk.vercel.app/)
-- **Industrial Condition Agent** (Vaca Muerta Build 2026, ganador del eje Energía, equipo de 3): agente de IA para diagnosticar fallas en bombas centrífugas. Mi aporte: catálogo de fallas, criterio de campo y evaluación.
+- **Industrial Condition Agent** (Vaca Muerta Build 2026, ganador del eje Energía, equipo de 3): agente de IA para diagnosticar fallas en bombas centrífugas. Mi aporte: catálogo de fallas, criterio de campo y evaluación. [Ver la landing](https://ica-landing-vacamuerta-build.vercel.app/)
 - **Experiencia previa** (práctica profesional, 2026): migración de un ERP de escritorio C#/.NET a web (Angular, FastAPI, PostgreSQL) y funcionalidades de una plataforma RPA.
 
 ## Stack
